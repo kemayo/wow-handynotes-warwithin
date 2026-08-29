@@ -14,6 +14,7 @@
 
 handler\handler.xml
 
+constants.lua
 warwithin.lua
 
 zones\AzjKahet.lua
