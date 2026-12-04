@@ -1,4 +1,4 @@
-## Interface: 120100, 120007
+## Interface: 120107
 ## Title: HandyNotes: The War Within Treasures and Rares
 ## Notes: Where are the hidden treasures in the War Within?
 ## Author: Kemayo
@@ -11,6 +11,7 @@
 ## X-Wago-ID: 56n9w0N9
 ## SavedVariables: HandyNotes_WarWithinDB
 ## RequiredDeps: HandyNotes
+## AllowLoadGameType: standard
 
 handler\handler.xml
 
